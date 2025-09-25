@@ -1,0 +1,12 @@
+Contexto:
+Los datos que descargue son sobre información corresponde al número de tarjetas de crédito y débito vigentes a la fecha de corte, vigentes durante el mes, canceladas y bloqueadas, saldo de la cartera por compras y avances por franquicia y las compras y retiros con las tarjetas débito de los establecimientos de crédito.  Proporcionado por la Superintendicia Financiera de Colombia
+
+Paso a paso:
+1. Descargo el csv que tiene 168k filas y 11 columnas
+2. Cargo el csv al power Bi
+3. Veo analizo y comprendo los campos y los datos que ahí 
+4. Transformo los datos y cambio el tipo de dato de la columna FECHA DE CORTE de texto a Fecha
+5. Cambie el nombre de una columna, ya que no correspondía y era confuso con los datos que tenia y la renombre de NOMBRE_UCA a TIPO DE TARJETA
+6. Después creo que grafico sobre la base de datos
+7. Escojo un tipo de grafico de barras y en el eje X pongo (NOMBRE ENTIDAD) y el ejeY (TOTAL TARJETAS) para poder ver cual es la entidad bancaria que mas usuarios tiene entre personas naturales y jurídicas 
+8. Y ya con eso doy por concluida la actividad
